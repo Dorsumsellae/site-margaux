@@ -1,0 +1,27 @@
+# ─────────────────────────────────────────────────────────────
+#  .gitignore — Site MMB Ostéopathie animale
+#  Ce qui ne doit PAS être versionné ni publié sur GitHub Pages.
+# ─────────────────────────────────────────────────────────────
+
+# Bibliothèque source d'origine (~43 Mo), NON utilisée par le site.
+# Le site ne lit que le dossier assets/. (À conserver en sauvegarde ailleurs.)
+images/
+
+# Maquettes Canva — référence interne, à ne pas rendre publique.
+design-reference/
+
+# Archives / paquets générés (ZIP, dossiers de vérification…).
+dist/
+
+# Fichiers système (Windows / macOS).
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Dossiers de configuration d'éditeurs.
+.vscode/
+.idea/
+
+# Journaux et fichiers temporaires.
+*.log
+*.tmp

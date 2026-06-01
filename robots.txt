@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.mmb-osteopathie-animale.fr/sitemap.xml
